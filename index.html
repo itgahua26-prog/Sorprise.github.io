@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Day 🌻✨</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #FFE873, #FFB347);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Animación fondo */
+    body::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at center, rgba(255,255,255,0.15) 0%, transparent 70%);
+      animation: rotate 20s linear infinite;
+    }
+
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* Destellos ✨ */
+    .sparkle {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.7;
+      animation: float 6s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 0.7; }
+      50% { transform: translateY(-30px); opacity: 1; }
+      100% { transform: translateY(0); opacity: 0.7; }
+    }
+
+    /* Tarjetas */
+    .screen {
+      display: none;
+      text-align: center;
+      padding: 30px;
+      background: rgba(255,255,255,0.85);
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      max-width: 400px;
+      animation: fadeIn 1s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.2em;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    button {
+      margin: 12px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #FFD93D, #FFA952);
+      color: #333;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .hidden { display: none; }
+    .icon { font-size: 3em; margin: 20px 0; }
+  </style>
+</head>
+<body>
+  <!-- Destellos ✨ -->
+  <div class="sparkle" style="top:20%; left:15%; animation-delay:0s;"></div>
+  <div class="sparkle" style="top:50%; left:40%; animation-delay:2s;"></div>
+  <div class="sparkle" style="top:70%; left:70%; animation-delay:4s;"></div>
+  <div class="sparkle" style="top:30%; left:80%; animation-delay:1s;"></div>
+  <div class="sparkle" style="top:60%; left:20%; animation-delay:3s;"></div>
+
+  <!-- Pantallas -->
+  <div id="start" class="screen" style="display:block;">
+    <button onclick="showFlowers()">Entrar</button>
+  </div>
+
+  <div id="welcome" class="screen">
+    <img src="welcome_flores.jpg" alt="Ramo de flores amarillas">
+    <h1>Happy Day 🌻✨</h1>
+    <button onclick="showPassword()">Siguiente</button>
+  </div>
+
+  <div id="password" class="screen">
+    <h1>Ingresa la contraseña</h1>
+    <input type="password" id="pass" placeholder="Contraseña">
+    <br><br>
+    <button onclick="checkPassword()">Entrar</button>
+  </div>
+
+  <div id="modals" class="screen">
+    <h1 id="modalText">waaaaaaa Dios te bendiga Bibiiiii, añiooooo 🐭✨</h1>
+    <button onclick="nextModal()">Siguiente</button>
+  </div>
+
+  <div id="letter" class="screen">
+    <h1>📜</h1>
+    <p style="text-align:justify; max-height:200px; overflow-y:auto;">
+      Owwww paso ya un mes y medio 😭 ahhhhhhhh, no fue fácil sabes? Fue muy duro, pero fue necesario. Se qué de alguna manera Dios nos enseñó en confiar más en Él y depender más de Él. Ahhhh muchas gracias por la promesita que me diste el domingo 😭, de verdad está muy atesorado y aún más la palabra de Dios en ella 😭 y aún aún cuando lo tuviste buen tiempo en tu mano 😭...
+
+ <img src="imagen1.jpg" alt="Descripción" style="max-width:100%; border-radius:10px; margin:10px 0;">
+
+Ese domingo no fue bueno para mí estaba con todo el proceso de la disciplina y el hecho de que ya no estarás en Canto Grande y no sabía cómo despedirme, no sabía que hacer 😭. Había planes de salir a compartir con la hna. Sara e incluso Ito entregar un detalle a Bibi, pero el Señor sabe porque no se dió 😭, estaba bajoneado. Ahhh el pastor Enoc oro por tI con todo Canto Grande, sabes? Si le pedí a Dios que suceda ello, que te oren en Canto Grande, incluso en los adolescentes y se que fue así 😭, tenía ganas de grabar cuando te oraban y ahhh te veía desde arriba 😭, luego baje al set y ahhhh me diste la promesita, ahhh quería despedirme, quería hablar, termine rápido con llevar la batería arriba, pero te vi con Cielo también despidiendose y abrazadas... Y yo modo: que hagooo, que hagoooo 😭 y si esperaba noseeee seria evidente, solo me lajie y subí arriba 😭 y yo: mama quería despedirme 😭... y estuve mal .... Te retiraste :c .... Luego mamá me dice en ir cerca a tu casa y todo ello. Y tampoco se dió. Pero Dios sabe el porque 😭, así que amén. Llegó el día de tu viaje y yo modo, señor Kenny se va 😭 y ahhhh recibí tu mensaje 😭✨ y yo ahhhh y cuando llegaste ahhhhh 😭, fue difícil dar inicio al tiempo de mes y medio; Ore bastante por ti en qué Dios te guardará, tanto físicamente como espiritualmente 😭 y que nunca te dejará y sé que asi fue 😭✨. Iban pasando los días y no... No estaba Bibi en Canto Grande :c aún el domingo no estaba... Ahhh, subí a los niños a apoyar y tú ausencia ahhhh 😭....
+
+<img src="imagen2.jpg" alt="Descripción" style="max-width:100%; border-radius:10px; margin:10px 0;"> 
+
+Era un consuelo muy grande verte, en el aire libre con los jóvenes allá
+
+<img src="imagen3.jpg" alt="Descripción" style="max-width:100%; border-radius:10px; margin:10px 0;">
+
+<img src="Screenshot_2025-08-17-14-57-25-865_com.whatsapp.jpg" alt="Descripción" style="max-width:100%; border-radius:10px; margin:10px 0;">
+
+verte en las transmisiones como Dios hablaba a tu vida ahhh, como Dios te ministraba
+
+<img src="imagen4.jpg" alt="Descripción" style="max-width:100%; border-radius:10px; margin:10px 0;">
+
+y yo modo: Señor renuevalaaa, ministralaaaa 😭✨. Waaaa cuando te presentaron waaa ✨✨
+
+<img src="imagen5.jpg" alt="Descripción" style="max-width:100%; border-radius:10px; margin:10px 0;">
+
+(mucho tardaron en presentarte ohhhhh, está bien, está bien ✨) fui muy feliz mis ojos se hicieron agüita y yo modo: Gracias Señor 😭✨.... Me goce mucho verte avanzar en la universidad a través de tus estados y aunnn osheeee la bicii 🚲 (ya investigue también ✨)
+
+<img src="imagen6.jpg" alt="Descripción" style="max-width:100%; border-radius:10px; margin:10px 0;">
+
+<img src="Screenshot_2025-08-11-10-09-33-927_com.whatsapp.jpg" alt="Descripción" style="max-width:100%; border-radius:10px; margin:10px 0;">
+
+waaa me goce mucho ✨, se que no ha Sido nada fácil para ti, el adaptarse casi en un mundo o realidad totalmente nuevo, se que haz tenido tus luchas ahhhh, pero Dios te ha guardado 😭 ... Te llamé el domingo porque si me dolió y dije Bibi no esta bien. Ore y decidí llamarte. Me goce mucho que haya sido de bendición porque también Dios me habló a mi y ahhh 😭✨, y muchas gracias, muchas gracias porque y porque sí aja ✨🐭 Dios es muy bueno Bibi, por favor seguí esforzándote mucho 😭✨ lo estas haciendo muy bien ahhhh....✨✨
+
+    <h3>🎵 Audio</h3>
+    <audio controls>
+      <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+    <h3>🎧 Spoiler</h3>
+    <button onclick="playSpoiler()">Escuchar spoiler</button>
+  </div>
+
+  <div id="spoiler" class="screen">
+    <h1>Escúchalo con cuidado ✨</h1>
+    <audio id="spoilerAudio">
+      <source src="spoiler.mp3" type="audio/mpeg">
+    </audio>
+    <button onclick="playOnce()">▶️ Reproducir</button>
+    <p id="onceMsg" class="hidden">Este audio ya no está disponible ❌</p>
+    <br>
+    <button onclick="showPause()">Siguiente</button>
+  </div>
+
+  <div id="pause" class="screen">
+    <div class="icon">⏸️</div>
+    <h1>Se solicita la contraseña</h1>
+    <input type="password" id="resumePass" placeholder="Contraseña">
+    <br><br>
+    <button onclick="resumeFlow()">Reanudar</button>
+  </div>
+
+  <div id="play" class="screen">
+    <div class="icon">▶️</div>
+    <h1>Kanzamida ✨🐭</h1>
+    <button onclick="goWhatsapp()">Entrar</button>
+  </div>
+
+  <script>
+    const PASSWORD = "030405";
+    let modalStep = 0;
+    const modalsText = [
+      "waaaaaaa Dios te bendiga Bibiiiii, añiooooo 🐭✨",
+      "¿Estás segura de acceder al archivo?",
+      "¿Segurísima? 🐭✨",
+      "Adelante y arrepentíos xdxd"
+    ];
+    let spoilerPlayed = false;
+
+    function showFlowers() {
+      document.getElementById("start").style.display = "none";
+      document.getElementById("welcome").style.display = "block";
+    }
+
+    function showPassword() {
+      document.getElementById("welcome").style.display = "none";
+      document.getElementById("password").style.display = "block";
+    }
+
+    function checkPassword() {
+      const input = document.getElementById("pass").value;
+      if (input === PASSWORD) {
+        document.getElementById("password").style.display = "none";
+        document.getElementById("modals").style.display = "block";
+      } else {
+        alert("Contraseña incorrecta");
+      }
+    }
+
+    function nextModal() {
+      modalStep++;
+      if (modalStep < modalsText.length) {
+        document.getElementById("modalText").innerText = modalsText[modalStep];
+      } else {
+        document.getElementById("modals").style.display = "none";
+        document.getElementById("letter").style.display = "block";
+      }
+    }
+
+    function playSpoiler() {
+      document.getElementById("letter").style.display = "none";
+      document.getElementById("spoiler").style.display = "block";
+    }
+
+    function playOnce() {
+      if (!spoilerPlayed) {
+        document.getElementById("spoilerAudio").play();
+        spoilerPlayed = true;
+      } else {
+        document.getElementById("spoilerAudio").pause();
+        document.getElementById("spoilerAudio").style.display = "none";
+        document.getElementById("onceMsg").classList.remove("hidden");
+      }
+    }
+
+    function showPause() {
+      document.getElementById("spoiler").style.display = "none";
+      document.getElementById("pause").style.display = "block";
+    }
+
+    function resumeFlow() {
+      const input = document.getElementById("resumePass").value;
+      if (input === PASSWORD) {
+        document.getElementById("pause").style.display = "none";
+        document.getElementById("play").style.display = "block";
+      } else {
+        alert("Contraseña incorrecta");
+      }
+    }
+
+    function goWhatsapp() {
+      window.location.href = "https://wa.me/51930809831";
+    }
+  </script>
+</body>
+</html>
